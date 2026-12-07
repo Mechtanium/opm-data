@@ -37,9 +37,10 @@
 --     plan size grows logarithmically away from the centre.  The central
 --     column (I,J) = (11,11) is exactly the 0.5 ft wellbore footprint.
 --   * SCHEDULE.  The four-period coning schedule is replaced by a single
---     fixed 400 STB/D oil rate held for the full 900 days, so the well
+--     fixed 1000 STB/D oil rate held for the full 900 days, so the well
 --     produces a clean, continuously declining pressure transient.  The
---     Table-3 3000 psi minimum BHFP is retained only as a safety limit.
+--     Table-3 3000 psi minimum BHFP is replaced by a 100 psi safety limit to
+--     a sufficiently long decline window without witch to pressure control.
 --   * Report times are graded (logarithmic over the first day, then linear)
 --     for semilog / log-log well-test diagnostics.
 --   * PORO is layer-uniform at the Table-2 values; the sibling deck
